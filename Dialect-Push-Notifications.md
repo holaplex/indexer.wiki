@@ -56,7 +56,7 @@ create table offer_events (
 ## Tasks
 
 - [ ] Make API call to Dialect when writing a `offer_event`
-- [ ] Show query root field for offers
+- [x] Show query root field for offers
 ```graphql
 query {
   offer(address: "{bid_receipt_address}") {
